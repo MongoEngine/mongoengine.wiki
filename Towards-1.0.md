@@ -15,3 +15,5 @@ We all wish to arrive to a feature-full and stable version as soon as possible, 
 * [ ] Drop Python 2.6 support, update the test to use cleaner assertIn, assertIsNone, use with() context managers where it is possible
 * [ ] Drop PyMongo 2.X support? Why not, it will probably be more than one year old and support connections to MongoDB 2.X
 * [ ] Drop MongoDB 2.4 support? 3.2 (or more) may be out by that time
+
+You may edit this page directly if you think we missed an important point or discuss it or give an upvote to one point on this [Issue / Discussion Page](https://github.com/MongoEngine/mongoengine/issues/996)
