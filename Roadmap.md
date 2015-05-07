@@ -14,3 +14,6 @@ Besides focusing on resolving many of the smaller issues and bugs raised in the 
 # 1.0
 
 It will probably need a couple more 0.X releases to get us there since we are lacking several features. You can find more details about what should be achieved in the dedicated page [[ Towards 1.0]]
+
+
+If you think we missed an important point or fail in our prioritisation, you may edit this page directly  or discuss it on this [Issue / Discussion Page](https://github.com/MongoEngine/mongoengine/issues/996)
