@@ -1,4 +1,4 @@
-Upcoming versions
+Upcoming versions. You may also have a look at the [ milestones ] (https://github.com/MongoEngine/mongoengine/milestones)
 
 # 0.10
 
