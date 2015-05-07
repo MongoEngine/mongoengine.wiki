@@ -13,4 +13,4 @@ Besides focusing on resolving many of the smaller issues and bugs raised in the 
 
 # 1.0
 
-It will probably need a couple more 0.X releases to get us there since we are lacking several features. You can find more details about what should be achieved in the dedicated page
+It will probably need a couple more 0.X releases to get us there since we are lacking several features. You can find more details about what should be achieved in the dedicated page [[ Towards 1.0]]
