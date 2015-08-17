@@ -9,7 +9,7 @@ We all wish to arrive to a feature-full and stable version as soon as possible, 
 * [ ] Index creation: we support almost all possible way to create index, the corresponding code is dirty and poorly comprehensible. Time for a cleanup and clearness on how to use it.
 * [ ] Implement PyMongo 3.X optimizations, mainly bulk possibilities
 * [ ] Automatic testing of various MongoDB versions
-* [ ] Work on performance, some open issues are about this point, also checking [MongoMallard](https://github.com/elasticsales/mongoengine): the elasticsales fork loses some features but is very performant because it doesnt cast everything into Document objects all the time.
+* [ ] Work on [[Performance]], some open issues are about this point, also checking [MongoMallard](https://github.com/elasticsales/mongoengine): the elasticsales fork loses some features but is very performant because it doesnt cast everything into Document objects all the time.
 * [ ] Search support - native support of search
 * [ ] Unique Python code-base, get rid of 2to3, using six?
 * [ ] Drop Python 2.6 support, update the test to use cleaner assertIn, assertIsNone, use with() context managers where it is possible
