@@ -8,12 +8,12 @@ We all wish to arrive to a feature-full and stable version as soon as possible, 
 * [ ] Connection(Client), how we use it, how we test it, check the [Issue label] (https://github.com/MongoEngine/mongoengine/issues?q=is%3Aopen+is%3Aissue+label%3AClient%2FConnect)
 * [ ] Index creation: we support almost all possible way to create index, the corresponding code is dirty and poorly comprehensible. Time for a cleanup and clearness on how to use it.
 * [ ] Implement PyMongo 3.X optimizations, mainly bulk possibilities
-* [ ] Automatic testing of various MongoDB versions
+* [x] Automatic testing of various MongoDB versions
 * [ ] Work on [[Performance]], some open issues are about this point, also checking [MongoMallard](https://github.com/elasticsales/mongoengine): the elasticsales fork loses some features but is very performant because it doesnt cast everything into Document objects all the time.
 * [ ] Search support - native support of search
 * [ ] Unique Python code-base, get rid of 2to3, using six?
-* [ ] Drop Python 2.6 support, update the test to use cleaner assertIn, assertIsNone, use with() context managers where it is possible
-* [ ] Drop PyMongo 2.X support? Why not, it will probably be more than one year old and support connections to MongoDB 2.X
-* [ ] Drop MongoDB 2.4 support? 3.2 (or more) may be out by that time
+* [x] Drop Python 2.6 support, update the test to use cleaner assertIn, assertIsNone, use with() context managers where it is possible
+* [x] Drop PyMongo 2.X support? Why not, it will probably be more than one year old and support connections to MongoDB 2.X
+* [x] Drop MongoDB 2.4 support? 3.2 (or more) may be out by that time
 
 You may edit this page directly if you think we missed an important point or discuss it or give an upvote to one point on this [Issue / Discussion Page](https://github.com/MongoEngine/mongoengine/issues/996)
