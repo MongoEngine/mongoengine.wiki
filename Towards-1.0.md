@@ -6,7 +6,7 @@ We all wish to arrive to a feature-full and stable version as soon as possible, 
 * [ ] De-/Referencing, inconsistent behaviour, performance concerns, check the [Issue label] (https://github.com/MongoEngine/mongoengine/issues?q=is%3Aopen+is%3Aissue+label%3A%28De%29Reference)
 * [ ] Aggregation Framework, use it, recommend over Map-Reduce and implement new functionalities, check the [Issue label] (https://github.com/MongoEngine/mongoengine/issues?q=is%3Aopen+is%3Aissue+label%3A%22Aggregation+Framework%22)
 * [ ] Connection(Client), how we use it, how we test it, check the [Issue label] (https://github.com/MongoEngine/mongoengine/issues?q=is%3Aopen+is%3Aissue+label%3AClient%2FConnect)
-* [ ] Index creation: we support almost all possible way to create index, the corresponding code is dirty and poorly comprehensible. Time for a cleanup and clearness on how to use it.
+* [ ] Index creation: we support almost all possible way to create index, the corresponding code is dirty and poorly comprehensible. Time for a cleanup and clearness on how to use it. See https://github.com/MongoEngine/mongoengine/issues/357.
 * [ ] Implement PyMongo 3.X optimizations, mainly bulk possibilities
 * [x] Automatic testing of various MongoDB versions
 * [ ] Work on [[Performance]], some open issues are about this point, also checking [MongoMallard](https://github.com/elasticsales/mongoengine): the elasticsales fork loses some features but is very performant because it doesnt cast everything into Document objects all the time.
